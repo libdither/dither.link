@@ -1,3 +1,5 @@
+> **Moved:** this site now lives in the [libdither/libdither](https://github.com/libdither/libdither) monorepo under [`website/`](https://github.com/libdither/libdither/tree/main/website), with this repo's full history merged in. Deploys to <https://dither.link> happen from there. This repo is archived and read-only.
+
 # www.dither.link website
 
 Website for Dither, hosts the entirety of [libdither/dither-spec](https://github.com/libdither/dither-spec) in addition to an introduction to Dither
